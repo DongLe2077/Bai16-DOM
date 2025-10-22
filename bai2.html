@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2 - DOM</title>
+    <style>
+        body {
+            background-color: #D3C5BC; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+            transition: background-color 0.5s ease;
+        }
+
+        #colorInput {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-left: 8px;
+            border: none;
+            background-color: #34495E; 
+            color: white;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div style="display: flex; gap: 8px;">
+        <input type="text" id="colorInput" placeholder="Nhập màu">
+        <button onclick="changeColor()">Áp dụng</button>
+    </div>
+
+    <script>
+        function changeColor() {
+            const colorValue = document.getElementById('colorInput').value;
+
+            if (colorValue) {
+                document.body.style.backgroundColor = colorValue;
+            } else {
+                alert("Vui lòng nhập tên màu hoặc mã màu!");
+            }
+        }
+    </script>
+
+</body>
+</html>
